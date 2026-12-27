@@ -91,13 +91,3 @@ To reproduce the three rows of **Table 4** ($2^{32}$, $2^{33}$, and $2^{34}$ col
 | $2^{34}$ | $2^{32}$ | `(1 << 11)` |
 
 - **Output:** Prints per-run zero-difference counts and the final empirical success probability over 1,000 trials. Intermediate surviving pairs are written to `survivingpairstosc.txt`.
-
----
-
-## Citation
-
-If you use this code in your research, please cite the accompanying paper (BibTeX entry to be finalized upon publication).
-
-## License
-
-This code is provided for academic verification and research purposes.
